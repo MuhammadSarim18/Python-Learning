@@ -28,14 +28,22 @@
 # rock = 1
 # paper =2
 # scissor = 3
-# if user=="rock" and comp == 1:
-#   print(f"You choose {user} and computer choose {comp} \nYou win")
-# elif user=="paper" and comp == 2:
-#   print(f"You choose {user} and computer choose {comp} \nYou win")
-# elif user=="scissor" and comp == 3:
-#   print(f"You choose {user} and computer choose {comp} \nYou win")
+# if user=="rock" and comp == 2:
+#   print(f"You choose {user} and computer choose paper \nComputer win")
+# elif user=="paper" and comp == 3:
+#   print(f"You choose {user} and computer choose scissor \nComputer win")
+# elif user=="scissor" and comp == 1:
+#   print(f"You choose {user} and computer choose rock \nComputer win")
+# elif user=="scissor" and comp == 2:
+#   print(f"You choose {user} and computer choose paper \nYou win")
+# elif user=="rock" and comp == 3:
+#   print(f"You choose {user} and computer choose scissor \nYou win")
+# elif user=="paper" and comp == 1:
+#  print(f"You choose {user} and computer choose rock \nYou win")
+# elif user==comp:
+#   print("Draw")
 # else:
-#    print("You lose")
+#   print("Invalid input")
 
 
 # Quiz Game
