@@ -79,3 +79,24 @@
 #     print("Incorrect")
 
 # print(f"Your score is {score}/3")
+
+
+# To-Do List
+# todo = ["buy groceries", "finish homework"]
+# for task in todo:
+#   print(task)
+
+# while True:
+#   item = input("Enter: ")
+#   operation = input("Enter operation: ")
+#   match  operation:
+#     case "add":
+#       todo.append(item)
+#       print(todo)
+#     case "remove": 
+#       for work in todo:
+#         if item == work:
+#           todo.remove(work)
+#           print(todo)
+#     case "exit":
+#       break
