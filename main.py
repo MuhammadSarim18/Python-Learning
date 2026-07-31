@@ -103,20 +103,29 @@
 
 
 # Password Generator
-import string
-import random
+# import string
+# import random
 
-lowCase = string.ascii_lowercase
-upCase = string.ascii_uppercase
-digits = string.digits
-symbols = string.punctuation
+# lowCase = string.ascii_lowercase
+# upCase = string.ascii_uppercase
+# digits = string.digits
+# symbols = string.punctuation
 
-masterBox = lowCase+upCase+digits+symbols
+# masterBox = lowCase+upCase+digits+symbols
 
-passLength = input("How many characters long do you want your password? ")
-comp = random.randint(1,94)
-password = ""
-for i in range(int(passLength)):
-   password += masterBox[comp]
-   comp = random.randint(1,94)
-print(f"Your password is {password}")
+# passLength = input("How many characters long do you want your password? ")
+# comp = random.randint(1,94)
+# password = ""
+# for i in range(int(passLength)):
+#    password += masterBox[comp]
+#    comp = random.randint(1,94)
+# print(f"Your password is {password}")
+
+
+# Word Counter
+# sentence = input("Enter scentence: ")
+# ScenLength = len(sentence)
+# print(ScenLength)
+# if " " in sentence:
+#   print(f"There is {sentence.count(' ')} in your sentence")
+
