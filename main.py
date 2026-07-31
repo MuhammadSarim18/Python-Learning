@@ -100,3 +100,23 @@
 #           print(todo)
 #     case "exit":
 #       break
+
+
+# Password Generator
+import string
+import random
+
+lowCase = string.ascii_lowercase
+upCase = string.ascii_uppercase
+digits = string.digits
+symbols = string.punctuation
+
+masterBox = lowCase+upCase+digits+symbols
+
+passLength = input("How many characters long do you want your password? ")
+comp = random.randint(1,94)
+password = ""
+for i in range(int(passLength)):
+   password += masterBox[comp]
+   comp = random.randint(1,94)
+print(f"Your password is {password}")
