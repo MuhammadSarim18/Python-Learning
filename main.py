@@ -129,3 +129,19 @@
 # if " " in sentence:
 #   print(f"There is {sentence.count(' ')} in your sentence")
 
+# Simple ATM
+# balance = 1000;
+# while True:
+#   action =  input("Enter action: ")
+#   if action == "deposit":
+#     amount = int(input("Enter ther amount: "))
+#     balance += amount;
+#     print(f"Your balance is {balance}")
+#   elif (action == "withdraw"):
+#    amount = int(input("Enter ther amount: "))
+#    balance -= amount;
+#    print(f"Your balance is {balance}")
+#   elif(action == "check balance"):
+#     print(f"Your balance is {balance}")
+#   elif(action == "exit"):
+#     break
