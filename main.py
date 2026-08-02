@@ -145,3 +145,20 @@
 #     print(f"Your balance is {balance}")
 #   elif(action == "exit"):
 #     break
+
+
+# Practice Questions:
+
+# for i in range(1,100):
+#   if i%2==0:
+#     print(f"{i} is even")
+#   else:
+#     print(f"{i} is odd")
+
+# input = int(input("Enter a number: "))
+# if (input%2==0):
+#    print("Even")
+# elif (input%2!=0):
+#    print("Odd")
+
+
