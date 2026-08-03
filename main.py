@@ -162,3 +162,135 @@
 #    print("Odd")
 
 
+# ATM with Functions
+# balance = 0;
+# tracking_history = []
+# def deposit(amount,balance,tracking_history):
+#   if(amount<0):
+#     print("Enter a valid amount")
+#     return balance;
+#   else:
+#     balance+=amount
+#     tracking_history.append(f"deposited {amount}")
+#     return balance;
+
+# def withdraw(amount,balance,tracking_history):
+#   if (amount>balance):
+#     print("Incufficient balance")
+#     return balance;
+#   else:
+#      balance-=amount
+#      tracking_history.append(f"withdrew {amount}")
+#      return balance;
+
+# def checkBalance(balance):
+#    print(f"Your balance is {balance}")
+
+# def transactionHistory(tracking_history):
+#    for history in tracking_history:
+#       print(history)
+
+# while True:
+#   user = input("Enter action: ")
+#   if user=="deposit":
+#     amount = int(input("Enter amount: "))
+#     balance = deposit(amount,balance,tracking_history)
+#   elif user=="withdraw":
+#     amount = int(input("Enter amount: "))
+#     balance = withdraw(amount,balance,tracking_history)
+#   elif user=="check balance":
+#     checkBalance(balance)
+#   elif user=="transaction history":
+#     transactionHistory(tracking_history)
+#   elif user=="exit":
+#       print("Thank you for using our ATM")
+#       break
+
+# Calculator With Improvements
+# def userInput():
+#     while True:
+#       try:
+#         num1 = int(input("Enter a number: "))
+#         break
+#       except ValueError:
+#         print("Enter a valid number")
+        
+#     while True:
+#       try:
+#         num2 = int(input("Enter another number: "))
+#         break
+#       except ValueError:
+#         print("Enter a valid number")
+        
+#     symbol = input("Enter calculation: ")
+#     return num1,num2,symbol
+
+# def calculator(num1,num2,symbol):
+#   if symbol == "+":
+#     return num1+num2
+#   elif symbol == "-":
+#     return num1-num2
+#   elif(symbol == '*'):
+#     return num1*num2
+#   elif(symbol == '/'):
+#     try:
+#       return num1/num2
+#     except ZeroDivisionError:
+#      print("Cannot divide by zero")
+#      return None
+#   else:
+#      print("Invalid input")
+
+
+# while True:
+#   num1,num2,symbol = userInput()
+#   result = calculator(num1,num2,symbol)
+
+#   if result is not None:
+#      print(f"Result: {result}")
+
+#   user = input("Do you want to continue? (y/n): ")
+#   if user.lower() != "y":
+#    break
+
+
+# To-Do List with file handling
+# def loadFile():
+#   file = open("tasks.txt", "r")
+#   tasks = file.read().splitlines()
+#   file.close()
+#   return tasks
+
+# def saveFile(tasks):
+#   file = open("tasks.txt", "w")
+#   for task in tasks:
+#     file.write(task + "\n")
+
+# def addTask(task):
+#   tasks=loadFile();
+#   tasks.append(task)
+#   print("Task added successfully")
+#   saveFile(tasks)
+
+# def removeTask(task):
+#   tasks=loadFile()
+#   for work in tasks:
+#     if task == work:
+#       tasks.remove(work)
+#       print("Task removed successfully")
+#       saveFile(tasks)
+
+
+# while True:
+#   item = input("Enter: ")
+#   operation = input("Enter operation: ")
+#   match  operation:
+#     case "add":
+#       addTask(item)
+#     case "remove": 
+#       removeTask(item)
+#     case "exit":
+#       break
+
+
+
